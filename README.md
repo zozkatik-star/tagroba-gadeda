@@ -1,2 +1,0 @@
-# tagroba-gadeda
-تجربه
